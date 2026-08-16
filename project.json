@@ -1,0 +1,17 @@
+{
+  "number": 333,
+  "name": "database-schema-analyzer",
+  "title": "Database Schema Analyzer",
+  "niche": "tenant-aware relational schema design",
+  "target_user": "database designers",
+  "primary_skill": "MySQL schema modeling",
+  "secondary_skills": "Analyzer, validation, documentation, privacy-aware sample data",
+  "stack": "sql",
+  "kind": "sql",
+  "workflow": "compare records and explain the largest drivers for tenant-aware relational schema design.",
+  "input_data": "tabular sample records",
+  "expected_output": "ranked analysis report",
+  "uniqueness": "Domain database-schema addresses tenant-aware relational schema design; workflow analyzer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 34,
+  "workflow_index": 3
+}
